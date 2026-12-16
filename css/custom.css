@@ -1709,20 +1709,21 @@ header.main-header .header-sticky.active{
 }
 
 .portfolio-image figure{
-	border-radius: 30px;
+	border-radius: 16px;
 	overflow: hidden;
 }
 
+/* 16/9 = ratio of the interface captures, so they show uncropped */
 .portfolio-image figure img{
 	width: 100%;
-	aspect-ratio: 1 / 0.999;
+	aspect-ratio: 16 / 9;
 	object-fit: cover;
-	border-radius: 30px;
+	border-radius: 16px;
 	transition: all 0.4s ease-in-out;
 }
 
 .portfolio-item:hover .portfolio-image figure img{
-	transform: scale(1.1);
+	transform: scale(1.03);
 }
 
 .portfolio-image .portfolio-btn{
@@ -4258,8 +4259,7 @@ header.main-header .header-sticky.active{
 
 .project-feature-image img{
 	width: 100%;
-	aspect-ratio: 1 / 0.598;
-	object-fit: cover;
+	height: auto;
 	border-radius: 30px;
 }
 
@@ -5055,13 +5055,9 @@ header.main-header .header-sticky.active{
 		margin-bottom: 15px;
 	}
 
-	.portfolio-image figure{
-		border-radius: 20px;
-	}
-
+	.portfolio-image figure,
 	.portfolio-image figure img{
-		aspect-ratio: 1 / 0.89;
-		border-radius: 20px;
+		border-radius: 12px;
 	}
 
 	.portfolio-image .portfolio-btn a{
@@ -5698,7 +5694,7 @@ header.main-header .header-sticky.active{
 
 	.project-feature-image figure,
 	.project-feature-image img{
-		border-radius: 20px;
+		border-radius: 12px;
 	}
 
 	.project-entry{
